@@ -37,10 +37,10 @@ A consumer GPS chip gives you neither at the required quality. It gives you a po
 
 |Gap|Technology that closes it|Section|
 |---|---|---|
-|Metre-level position → centimetre-level|Carrier phase + corrections (RTK / PPP)|[3](https://claude.ai/chat/d335a5c9-8285-4644-9165-68ce413ede8d#3-the-two-measurements-pseudorange-and-carrier-phase), [5](https://claude.ai/chat/d335a5c9-8285-4644-9165-68ce413ede8d#5-correction-methods-the-osr-and-ssr-families)|
-|No heading when stationary|Dual antenna (GNSS attitude)|[7](https://claude.ai/chat/d335a5c9-8285-4644-9165-68ce413ede8d#7-why-two-antennas)|
-|Dropouts under bridges, trees, buildings|Inertial sensors + wheel odometry (INS fusion)|[8](https://claude.ai/chat/d335a5c9-8285-4644-9165-68ce413ede8d#8-why-an-imu-gnssins-integration)|
-|Corrections have to physically arrive|RTCM over NTRIP|[6](https://claude.ai/chat/d335a5c9-8285-4644-9165-68ce413ede8d#6-how-corrections-reach-the-receiver-rtcm-and-ntrip)|
+|Metre-level position → centimetre-level|Carrier phase + corrections (RTK / PPP)|[3], [5]|
+|No heading when stationary|Dual antenna (GNSS attitude)|[7]
+|Dropouts under bridges, trees, buildings|Inertial sensors + wheel odometry (INS fusion)|[8]
+|Corrections have to physically arrive|RTCM over NTRIP|[6]
 
 Everything else is detail about _how well_ and _at what cost_.
 
